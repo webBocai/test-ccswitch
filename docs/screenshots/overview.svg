@@ -1,0 +1,133 @@
+<svg width="1600" height="940" viewBox="0 0 1600 940" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1440" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1600" height="940" filterUnits="userSpaceOnUse">
+      <feOffset dy="14"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0588235 0 0 0 0 0.0941176 0 0 0 0 0.164706 0 0 0 0.08 0"/>
+      <feBlend in2="SourceGraphic" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="940" rx="28" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="34" y="28" width="1532" height="884" rx="28" fill="#F8FBFF"/>
+  </g>
+
+  <rect x="68" y="54" width="1220" height="124" rx="30" fill="white" stroke="#E5EDF9"/>
+  <rect x="96" y="84" width="52" height="52" rx="18" fill="url(#brand)"/>
+  <text x="122" y="117" text-anchor="middle" fill="white" font-size="20" font-family="Segoe UI, Arial, sans-serif" font-weight="700">CC</text>
+  <text x="168" y="94" fill="#2563EB" font-size="18" font-family="Segoe UI, Arial, sans-serif" font-weight="600">CC Switch</text>
+  <text x="168" y="136" fill="#0F172A" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Switch Claude and Codex profiles with less friction</text>
+  <text x="168" y="166" fill="#64748B" font-size="16" font-family="Segoe UI, Arial, sans-serif">Save multiple configs, edit JSON or TOML, and sync to real local client files.</text>
+
+  <rect x="1112" y="82" width="76" height="42" rx="20" fill="#F8FAFC" stroke="#D7E2F0"/>
+  <text x="1150" y="108" text-anchor="middle" fill="#334155" font-size="16" font-family="Segoe UI, Arial, sans-serif">All</text>
+  <rect x="1200" y="82" width="86" height="42" rx="20" fill="#111827"/>
+  <text x="1243" y="108" text-anchor="middle" fill="white" font-size="16" font-family="Segoe UI, Arial, sans-serif">Import</text>
+
+  <rect x="68" y="198" width="458" height="168" rx="28" fill="white" stroke="#E5EDF9"/>
+  <rect x="548" y="198" width="458" height="168" rx="28" fill="white" stroke="#E5EDF9"/>
+  <rect x="1028" y="198" width="260" height="168" rx="28" fill="white" stroke="#E5EDF9"/>
+
+  <text x="92" y="238" fill="#94A3B8" font-size="13" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TOTAL PROFILES</text>
+  <text x="92" y="298" fill="#0F172A" font-size="48" font-family="Segoe UI, Arial, sans-serif" font-weight="800">3</text>
+  <text x="92" y="334" fill="#64748B" font-size="18" font-family="Segoe UI, Arial, sans-serif">Claude 1 / Codex 2</text>
+
+  <text x="572" y="238" fill="#94A3B8" font-size="13" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ACTIVE NOW</text>
+  <text x="572" y="298" fill="#0F172A" font-size="42" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Codex</text>
+  <text x="572" y="334" fill="#64748B" font-size="18" font-family="Segoe UI, Arial, sans-serif">codex-unlimited</text>
+
+  <text x="1052" y="238" fill="#94A3B8" font-size="13" font-family="Segoe UI, Arial, sans-serif" font-weight="700">SYNC STATUS</text>
+  <text x="1052" y="298" fill="#0F172A" font-size="42" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Success</text>
+  <text x="1052" y="334" fill="#64748B" font-size="15" font-family="Segoe UI, Arial, sans-serif">Last switch synced to local files.</text>
+
+  <rect x="68" y="390" width="980" height="468" rx="30" fill="white" stroke="#E5EDF9"/>
+  <text x="92" y="430" fill="#94A3B8" font-size="13" font-family="Segoe UI, Arial, sans-serif" font-weight="700">PROFILES</text>
+  <text x="92" y="468" fill="#0F172A" font-size="38" font-family="Segoe UI, Arial, sans-serif" font-weight="800">3</text>
+  <text x="92" y="500" fill="#64748B" font-size="16" font-family="Segoe UI, Arial, sans-serif">Click a card to edit it, or switch instantly from the list.</text>
+
+  <rect x="92" y="534" width="932" height="136" rx="30" fill="#F8FBFF" stroke="#8CB5FF" stroke-width="2"/>
+  <rect x="118" y="572" width="52" height="52" rx="18" fill="#F1F5F9" stroke="#D7E2F0"/>
+  <text x="144" y="604" text-anchor="middle" fill="#475569" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="700">C</text>
+  <text x="192" y="590" fill="#0F172A" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="800">codex-unlimited</text>
+  <rect x="366" y="566" width="74" height="28" rx="14" fill="#DCFCE7"/>
+  <text x="403" y="585" text-anchor="middle" fill="#15803D" font-size="14" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ACTIVE</text>
+  <text x="192" y="628" fill="#3B82F6" font-size="18" font-family="Segoe UI, Arial, sans-serif">https://gateway.example.com/v1</text>
+  <text x="192" y="655" fill="#94A3B8" font-size="14" font-family="Segoe UI, Arial, sans-serif">updated 2026-04-07 09:38</text>
+  <rect x="798" y="584" width="100" height="42" rx="20" fill="white" stroke="#CBD5E1"/>
+  <text x="848" y="610" text-anchor="middle" fill="#0F172A" font-size="16" font-family="Segoe UI, Arial, sans-serif">Edit</text>
+  <rect x="910" y="584" width="114" height="42" rx="20" fill="#1D4ED8"/>
+  <text x="967" y="610" text-anchor="middle" fill="white" font-size="16" font-family="Segoe UI, Arial, sans-serif">Activate</text>
+
+  <rect x="92" y="690" width="932" height="136" rx="30" fill="white" stroke="#E5EDF9"/>
+  <rect x="118" y="728" width="52" height="52" rx="18" fill="#F1F5F9" stroke="#D7E2F0"/>
+  <text x="144" y="760" text-anchor="middle" fill="#475569" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="700">A</text>
+  <text x="192" y="746" fill="#0F172A" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Claude Imported</text>
+  <rect x="386" y="722" width="74" height="28" rx="14" fill="#DBEAFE"/>
+  <text x="423" y="741" text-anchor="middle" fill="#1D4ED8" font-size="14" font-family="Segoe UI, Arial, sans-serif" font-weight="700">CLAUDE</text>
+  <text x="192" y="784" fill="#3B82F6" font-size="18" font-family="Segoe UI, Arial, sans-serif">https://api.anthropic.com</text>
+  <text x="192" y="811" fill="#94A3B8" font-size="14" font-family="Segoe UI, Arial, sans-serif">updated 2026-04-07 09:15</text>
+  <rect x="798" y="740" width="100" height="42" rx="20" fill="white" stroke="#CBD5E1"/>
+  <text x="848" y="766" text-anchor="middle" fill="#0F172A" font-size="16" font-family="Segoe UI, Arial, sans-serif">Edit</text>
+  <rect x="910" y="740" width="114" height="42" rx="20" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="967" y="766" text-anchor="middle" fill="#475569" font-size="16" font-family="Segoe UI, Arial, sans-serif">Activate</text>
+
+  <rect x="1072" y="390" width="216" height="468" rx="30" fill="white" stroke="#E5EDF9"/>
+  <text x="1096" y="430" fill="#94A3B8" font-size="13" font-family="Segoe UI, Arial, sans-serif" font-weight="700">RUNTIME STATUS</text>
+  <text x="1096" y="472" fill="#0F172A" font-size="20" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Codex / codex-unlimited</text>
+  <rect x="1096" y="500" width="168" height="82" rx="22" fill="#F8FAFC" stroke="#E5EDF9"/>
+  <text x="1116" y="528" fill="#94A3B8" font-size="12" font-family="Segoe UI, Arial, sans-serif" font-weight="700">LAST SWITCH</text>
+  <text x="1116" y="564" fill="#0F172A" font-size="18" font-family="Segoe UI, Arial, sans-serif" font-weight="700">2026-04-07 09:38</text>
+  <rect x="1096" y="604" width="168" height="88" rx="22" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1116" y="636" fill="#2563EB" font-size="12" font-family="Segoe UI, Arial, sans-serif" font-weight="700">EFFECTIVE CONFIG</text>
+  <text x="1116" y="664" fill="#334155" font-size="13" font-family="Consolas, monospace">runtime/effective-config.json</text>
+  <rect x="1096" y="716" width="168" height="118" rx="22" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="1116" y="746" fill="#D97706" font-size="12" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TARGET FILES</text>
+  <text x="1116" y="776" fill="#334155" font-size="13" font-family="Consolas, monospace">~/.codex/auth.json</text>
+  <text x="1116" y="804" fill="#334155" font-size="13" font-family="Consolas, monospace">~/.codex/config.toml</text>
+
+  <rect x="1298" y="0" width="302" height="940" fill="#FFFFFF"/>
+  <rect x="1298" y="0" width="1" height="940" fill="#E5EDF9"/>
+  <text x="1330" y="46" fill="#0F172A" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Edit Profile</text>
+  <rect x="1326" y="68" width="242" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1344" y="91" fill="#2563EB" font-size="14" font-family="Segoe UI, Arial, sans-serif">Active profiles are re-synced immediately after save.</text>
+
+  <text x="1326" y="136" fill="#334155" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Profile Name</text>
+  <rect x="1326" y="148" width="242" height="40" rx="18" fill="white" stroke="#D7E2F0"/>
+  <text x="1342" y="173" fill="#94A3B8" font-size="14" font-family="Segoe UI, Arial, sans-serif">Team Gateway</text>
+
+  <text x="1326" y="220" fill="#334155" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Provider</text>
+  <rect x="1326" y="232" width="242" height="40" rx="18" fill="white" stroke="#D7E2F0"/>
+  <text x="1342" y="257" fill="#0F172A" font-size="14" font-family="Segoe UI, Arial, sans-serif">Claude</text>
+
+  <text x="1326" y="304" fill="#334155" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">API Base URL</text>
+  <rect x="1326" y="316" width="242" height="40" rx="18" fill="white" stroke="#D7E2F0"/>
+  <text x="1342" y="341" fill="#0F172A" font-size="14" font-family="Segoe UI, Arial, sans-serif">https://api.anthropic.com</text>
+
+  <text x="1326" y="388" fill="#334155" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">API Key</text>
+  <rect x="1326" y="400" width="242" height="40" rx="18" fill="white" stroke="#D7E2F0"/>
+  <text x="1342" y="425" fill="#94A3B8" font-size="14" font-family="Segoe UI, Arial, sans-serif">sk-ant-********************************</text>
+
+  <text x="1326" y="480" fill="#334155" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Claude JSON Config</text>
+  <rect x="1508" y="464" width="60" height="26" rx="13" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1538" y="482" text-anchor="middle" fill="#2563EB" font-size="12" font-family="Segoe UI, Arial, sans-serif" font-weight="700">JSON</text>
+  <rect x="1326" y="498" width="242" height="264" rx="22" fill="white" stroke="#D7E2F0"/>
+  <text x="1344" y="534" fill="#334155" font-size="13" font-family="Consolas, monospace">{</text>
+  <text x="1360" y="558" fill="#334155" font-size="13" font-family="Consolas, monospace">"env": {</text>
+  <text x="1380" y="582" fill="#334155" font-size="13" font-family="Consolas, monospace">"ANTHROPIC_BASE_URL": "https://api.anthropic.com"</text>
+  <text x="1360" y="606" fill="#334155" font-size="13" font-family="Consolas, monospace">}</text>
+  <text x="1344" y="630" fill="#334155" font-size="13" font-family="Consolas, monospace">}</text>
+
+  <rect x="1326" y="782" width="242" height="48" rx="20" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1344" y="812" fill="#2563EB" font-size="14" font-family="Segoe UI, Arial, sans-serif">Raw JSON/TOML keeps advanced provider settings.</text>
+  <rect x="1326" y="846" width="242" height="48" rx="20" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="1344" y="876" fill="#D97706" font-size="14" font-family="Segoe UI, Arial, sans-serif">Activation writes directly to local client files.</text>
+</svg>
